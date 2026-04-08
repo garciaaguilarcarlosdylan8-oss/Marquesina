@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Marquesina</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="marquesina-container">
+    <div class="marquesina" id="marquesina">
+        Nombre: Carlos Dylan Garcia Aguilar | Campus: Texcoco | Proyecto: Portafolio
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
